@@ -1,6 +1,6 @@
-# Bruun Automation Lab
+# Bruun Automation Research Lab
 
-Welcome to the **Bruun Automation Lab** GitHub organization! We are a research group at the Georgia Institute of Technology focused on advancing the frontiers of **automation**, **robotics**, and **digital fabrication** in the built environment.
+Welcome to the **Bruun Automation Research Lab** GitHub organization! We are a research group at the Georgia Institute of Technology focused on advancing the frontiers of **automation**, **robotics**, and **digital fabrication** in the built environment.
 
 ### **Our Mission**
 We aim to revolutionize construction and material handling through:
@@ -22,7 +22,7 @@ You’ll find both **open-source** and **collaborative research** repositories h
 ### **Get Involved**
 We welcome contributions and collaborations! If you're interested in our work, feel free to:
 - **Submit an issue** to any of our public repositories.
-- **Contact us** via [email](mailto:bruun.lab@gatech.edu) for research inquiries.
+- **Contact us** via [email](mailto:edvard.bruun@ce.gatech.edu) for research inquiries.
 
 ---
 
